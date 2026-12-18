@@ -1,0 +1,17 @@
+
+# File sementara
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# File konfigurasi rahasia
+.env
+.env.*
+
+# Folder cache
+/cache/
+/tmp/
+
+# File diagnostik
+cek-php.php
